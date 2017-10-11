@@ -1,7 +1,7 @@
 Use Cases
 
-01.01 AddHabit
-01.02 ViewHabitDetail
+01.01 AddHabit\n
+01.02 ViewHabitDetail\n
 01.03 EditHabit
 01.04 DeleteHabit 
 01.05 ViewHabitList
