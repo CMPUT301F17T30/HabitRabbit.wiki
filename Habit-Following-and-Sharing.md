@@ -1,4 +1,5 @@
 | 05.01 RequestFollow |   |  
+| --- | --- |
 | Actors | User |  
 | Goal | User finds another user and sends out a follow request to this user |  
 | Trigger | User clicks the add button in Friends page |  
@@ -17,39 +18,40 @@
 | Notes |    |
 
 
-| 05.02 PermitFollow |    |    
+| 05.02 PermitFollow |    |  
+| --- | --- |  
 | Actors | User |   
-| Goal | User gives the permission to another user to follow or declines the follow request |   
-| Trigger | User clicks the request button in Friends page. |   
-| Precondition | None |  
-| Postcondition | System shows a list of requests sent out from different users |  
+| Goal | User gives the permission to another user to follow or declines the follow request |      
+| Trigger | User clicks the request button in Friends page. |     
+| Precondition | None |    
+| Postcondition | System shows a list of requests sent out from different users |   
 | Basic Flow | 1 User clicks the request button in Friends page |       
-|    | 2 System lists all the requests sent out from different users |    
-|    | 3 User clicks the accept button besides the request from one user |     
-|    | 4 System allows the user(who sent the request) to keep track of user’s habits, habits’ statues and most recent event of each habit |     
-|    | 5 System removes the request from request list |      
-|     | 6 User clicks the decline button besides the request from one user |       
-|    | 7 System removes the request from request list |      
-| Exceptions | 2 No one sends a request to user |        
-| Qualities | None |     
-| Constraints | None |
-| Extends |    |
-| Related Artifacts |    |
-| Notes |    |
+|    | 2 System lists all the requests sent out from different users |     
+|    | 3 User clicks the accept button besides the request from one user |      
+|    | 4 System allows the user(who sent the request) to keep track of user’s habits, habits’ statues and most recent event of each habit |        
+|    | 5 System removes the request from request list |         
+|     | 6 User clicks the decline button besides the request from one user |          
+|    | 7 System removes the request from request list |         
+| Exceptions | 2 No one sends a request to user |          
+| Qualities | None |       
+| Constraints | None |   
+| Extends |    |   
+| Related Artifacts |    |  
+| Notes |    |  
 
     
 | 05.03 ViewFriendHabits |    |
 | --- | --- |        
 | Actors | User, other following users |       
-| Goal | User can see a list of habits statues of the following users |       
-| Trigger | User clicks the Friend button in Main. |       
-| Precondition | None |      
-| Postcondition | System shows a list |      
-| Basic Flow | 1 User clicks the Friend button in Main |      
-|    | 2 Systems lists the habit statues and most recent event of the following user and they are ordered by users’ id then habit title |     
-| Exceptions | 2 User does not follow any user |       
-| Qualities |     |      
-| Constraints | None |
-| Extends |    |
-| Related Artifacts |    |
-| Notes |    |  
+| Goal | User can see a list of habits statues of the following users |          
+| Trigger | User clicks the Friend button in Main. |         
+| Precondition | None |         
+| Postcondition | System shows a list |         
+| Basic Flow | 1 User clicks the Friend button in Main |        
+|    | 2 Systems lists the habit statues and most recent event of the following user and they are ordered by users’ id then habit title |        
+| Exceptions | 2 User does not follow any user |          
+| Qualities |     |         
+| Constraints | None |    
+| Extends |    |    
+| Related Artifacts |    |   
+| Notes |    |      
