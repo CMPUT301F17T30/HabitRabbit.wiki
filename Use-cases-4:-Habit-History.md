@@ -11,7 +11,7 @@
 | Qualities |     |
 | Constraints |    |
 | Extends |    |
-| Related Artifacts |    |
+| Related Artifacts | US 4.01   |
 | Notes |    |   
 
    
@@ -32,7 +32,7 @@
 | Qualities |     |
 | Constraints |    |
 | Extends |    |
-| Related Artifacts |    |
+| Related Artifacts | US 4.02   |
 | Notes |    | 
   
 
@@ -53,5 +53,5 @@
 | Qualities |     |
 | Constraints |    |
 | Extends |    |
-| Related Artifacts |    |
+| Related Artifacts |  US 4.03  |
 | Notes |    |
