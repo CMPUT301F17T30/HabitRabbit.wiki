@@ -1,18 +1,16 @@
 Use Cases
 
-01.01 AddHabit
-
-Actors: User
-Goal:Add a new habit
-Trigger: User clicks on asdd habit button
-Precondition: None
-Postcondition:new habit is displayed in the list
-
-Basic Flow:
-1. user tells system that they wish to add a new habit
-2. system prompts user to enter the habit details
-3. user enters the habit details
-4. systems returns to main screen
+|01.01 AddHabit|   |
+| --- | --- |
+| Actors | User |
+| Goal | Add a new habit |
+| Trigger | User clicks on add habit button |
+| Precondition | None |
+| Postcondition | new habit is displayed in the list |
+| Basic Flow | 1. user tells system that they wish to add a new habit |
+|            | 2. system prompts user to enter the habit details |
+|            | 3. user enters the habit details |
+|            | 4. systems returns to main screen |
 
 01.02 ViewHabitDetail
 
