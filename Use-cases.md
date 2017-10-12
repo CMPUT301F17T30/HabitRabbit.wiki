@@ -9,7 +9,7 @@ Use Cases
 
 02.01 AddHabitEvent
 
-Actors: User
+Actors: User  
 Goal: User creates HabitEvent
 Trigger: User selects AddHabbitEvent
 Precondition: There is an existing Habit.
