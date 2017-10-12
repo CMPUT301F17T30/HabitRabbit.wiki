@@ -20,6 +20,8 @@ Map:  A Google map displaying the various HabitEvents completed with a location 
 Location:  Where the HabitEvent was completed.  
 Highlight:  A HabitEvent is Highlighted when it is within a range of the User's current Location.
 
+***
+
 References  
 Loop - Habit Tracker: A competing app currently on the market.  
   *Developer - Alinson S Xavier  
