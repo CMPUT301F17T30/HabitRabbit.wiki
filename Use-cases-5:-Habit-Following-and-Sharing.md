@@ -14,7 +14,7 @@
 | Qualities | The user who receives the request should have the exact user id. |  
 | Constraints | None |  
 | Extends |    |
-| Related Artifacts |    |
+| Related Artifacts | US 5.01   |
 | Notes |    |
 
 
@@ -36,7 +36,7 @@
 | Qualities | None |       
 | Constraints | None |   
 | Extends |    |   
-| Related Artifacts |    |  
+| Related Artifacts | US 5.02    |  
 | Notes |    |  
 
     
@@ -53,5 +53,5 @@
 | Qualities |     |         
 | Constraints | None |    
 | Extends |    |    
-| Related Artifacts |    |   
+| Related Artifacts | US 5.03   |   
 | Notes |    |      
