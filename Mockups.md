@@ -10,6 +10,9 @@
 ## ViewHabit ##
 ![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/view%20habit.png)
 
+## EditHabit ##
+![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/edit%20habit.png)
+
 ## HabitHistory  ##
 ![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/HabitHistoryComment.png)  
 
