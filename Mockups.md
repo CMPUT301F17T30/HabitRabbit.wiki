@@ -45,7 +45,7 @@
 ![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/Follower%20request%20list.png)
 
 ## SearchFriend ##
-![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/Search%20person%20following.png) 
+![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/Search%20person%20following.png)
 
 ## FriendLocation ##
 ![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/My%20friends%20habit%20events%20locations.png)
