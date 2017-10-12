@@ -1,6 +1,6 @@
 ## Glossary  
 
-| ### Term    | ### Definition |
+| Term | Definition |
 | User | the primary user of HabbitRabbit and person whose habits are tracked |
 | Main | the main screen of HabbitRabbit, which displays the user's list of habits to be completed |
 | HabitType | A type of activity that is repeated over a time frame, which is stored by HabbitRabbit |
