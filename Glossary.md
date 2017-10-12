@@ -58,3 +58,5 @@ Loop - Habit Tracker: A competing app currently on the market.
 Habit Tracker: A competing app currently on the market.  
   *Developer - App Holdings  
   *Link - https://play.google.com/store/apps/details?id=com.oristats.habitbull  
+Habit - Wikipedia: A brief explanation of a habit.
+  *Link - https://en.wikipedia.org/wiki/Habit
