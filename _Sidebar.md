@@ -12,3 +12,10 @@
 [habit history]: https://github.com/CMPUT301F17T30/HabitRabbit/wiki/Use-cases-4:-Habit-History
 [following]: https://github.com/CMPUT301F17T30/HabitRabbit/wiki/Use-cases-5:-Habit-Following-and-Sharing
 [maps]: https://github.com/CMPUT301F17T30/HabitRabbit/wiki/Use-cases-6:-Geolocation-and-Maps
+
+* [Mockups][mockups]
+    * [Storyboard][story]
+
+[mockups]: https://github.com/CMPUT301F17T30/HabitRabbit/wiki/Mockups
+
+
