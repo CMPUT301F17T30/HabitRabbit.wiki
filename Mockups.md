@@ -28,12 +28,21 @@
 ## EditEvent ##
 ![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/EditEventComment.png)  
 
+## CommentSearch ##
+![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/search%20in%20comment.png)
+
+## FilterHistory ##
+![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/Filter%20history.png)
+
 ## MyLocation ##
 ![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/My%20habit%20event%20location.png)
 
 
 ## FriendView ##
 ![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/FriendViewComment.png) 
+
+## FollowerRequest ##
+![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/Follower%20request%20list.png)
 
 ## SearchFriend ##
 ![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/Search%20person%20following.png) 
