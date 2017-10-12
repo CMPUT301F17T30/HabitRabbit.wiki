@@ -17,6 +17,8 @@ Postcondition: An existing Habit has a new HabitEvent, which has a name, the hab
 
 Basic Flow:  
 1 User tells System that they want a new HabitEvent  
+Exceptions:  
+1 There is no HabitType to assign HabitEvent to.
 2 System displays AddHabitEvent screen and prompts User for Name, HabitType, Comment(optional), and Photograph(optional).  
 3 User enters Name(required), HabitType(required), Comment(optional), and Photograph(optional).  
 4 System adds HabitEvent to HabitHistory, which the Event is also linked to HabitType.  
