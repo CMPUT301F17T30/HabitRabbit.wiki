@@ -1,0 +1,5 @@
+![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/AddEventComment.png)  
+![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/EditEventComment.png)  
+![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/FriendViewComment.png)  
+![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/HabitHistoryComment.png)  
+![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/ViewEventDetailComment.png)  
