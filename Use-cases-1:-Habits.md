@@ -11,9 +11,10 @@
 |            | 4. systems returns to main screen |
 | Exceptions |      |
 | Qualities |     |
-| Constraints |    |
+| Constraints |habit title no more than 20 characters|
+|            |habit reason be no more than 30 characters|
 | Extends |    |
-| Related Artifacts |    |
+| Related Artifacts | US 1.01, 1.06   |
 | Notes |    |
     
      
@@ -30,7 +31,7 @@
 | Qualities |     |
 | Constraints |    |
 | Extends |    |
-| Related Artifacts |    |
+| Related Artifacts | US 1.03   |
 | Notes |    |
    
     
@@ -49,7 +50,7 @@
 | Qualities |     |
 | Constraints |    |
 | Extends |    |
-| Related Artifacts |    |
+| Related Artifacts |US 1.04    |
 | Notes |    |
    
     
@@ -67,14 +68,14 @@
 | Qualities |     |
 | Constraints |    |
 | Extends |    |
-| Related Artifacts |    |
+| Related Artifacts |US 1.05    |
 | Notes |    |
   
     
 | 01.05 ViewHabitList |   |
 | --- | --- |
 | Actors | User |
-| Goal | to view the lis of habits |
+| Goal | to view the list of habits |
 | Trigger |    | 
 | Precondition | there are existing habits |
 | Postcondition | the habits are displayed |
@@ -84,5 +85,5 @@
 | Qualities |     |
 | Constraints |    |
 | Extends |    |
-| Related Artifacts |    |
+| Related Artifacts |US 1.07 and 1.08   |
 | Notes |    |
