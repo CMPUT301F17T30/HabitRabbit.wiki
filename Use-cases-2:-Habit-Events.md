@@ -14,7 +14,7 @@
 | Qualities |     |
 | Constraints | comment no more than 20 characters    |
 | Extends |    |
-| Related Artifacts | US 2.01 ,2.02, 2.03, 2.07   |
+| Related Artifacts | US 2.01 ,2.02, 2.03, 2.07, 7.01   |
 | Notes |    |
     
    
@@ -50,5 +50,24 @@
 | Qualities |     |
 | Constraints | At least one habit event exists   |
 | Extends |    |
-| Related Artifacts | US 2.06   |
+| Related Artifacts | US 2.06 , 7.01  |
+| Notes |    |   
+
+
+| 02.03 DeleteHabitEvent |     | 
+| --- | --- |
+| Actors | User |  
+| Goal | to update the details of a habit event | 
+| Trigger | User selects edit button| 
+| Precondition | There is an existing habit and an existing habit event,user is on detailed habit event screen|  
+| Postcondition | detailed habit event page shows updated info | 
+| Basic Flow | 1 User selects edit button |  
+|    | 2 System displays edit habit event page and prepopulates with current data|  
+|    | 3 User enters new data | 
+|    | 4 User hits confirm button |
+| Exceptions |      |
+| Qualities |     |
+| Constraints | comment no more than 20 characters  |
+| Extends |    |
+| Related Artifacts | US 2.05 ,2.02, 2.03, 7.01  |
 | Notes |    |   
