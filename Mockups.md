@@ -1,3 +1,6 @@
+##Login ##
+![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/login.png)
+
 ## HabitHistory  ##
 ![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/HabitHistoryComment.png)  
 
