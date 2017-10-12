@@ -1,10 +1,10 @@
 Glossary  
 
 
-### User: 
+**User:**
 the primary user of HabbitRabbit and person whose habits are tracked 
 
-**Main: **
+**Main:**
 the main screen of HabbitRabbit, which displays the user's list of habits to be completed  
 
 **HabitType:**
@@ -40,7 +40,7 @@ Look for specific HabitEvents and HabitTypes that contain keywords defined by th
 **Comment: **
 Additional information about the HabitEvent.  
 
-**Map: **
+**Map:**
  A Google map displaying the various HabitEvents completed with a location specified.  
 
 **Location:**  
