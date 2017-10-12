@@ -13,5 +13,5 @@
 | Qualities |     |
 | Constraints |    |
 | Extends |    |
-| Related Artifacts |    |
+| Related Artifacts |  US 3.01  |
 | Notes |    |
