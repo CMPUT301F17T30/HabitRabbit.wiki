@@ -15,4 +15,12 @@ Reason:  An reason for why the User wants to do and complete the specified Habit
 Comment:  Additional information about the HabitEvent.  
 Map:  A Google map displaying the various HabitEvents completed with a location specified.  
 Location:  Where the HabitEvent was completed.  
-Highlight:  A HabitEvent is Highlighted when it is within a range of the User's current Location.  
+Highlight:  A HabitEvent is Highlighted when it is within a range of the User's current Location.
+
+References
+Loop - Habit Tracker: A competing app currently on the market.  
+  *Developer - Alinson S Xavier
+  *Link - https://play.google.com/store/apps/details?id=org.isoron.uhabits
+Habit Tracker: A competing app currently on the market.
+  *Developer - App Holdings
+  *Link - https://play.google.com/store/apps/details?id=com.oristats.habitbull
