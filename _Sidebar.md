@@ -1,3 +1,4 @@
 * [Use Cases][use cases]
+** [Habits][habits]
 
-[use cases]:https://github.com/CMPUT301F17T30/HabitRabbit/wiki/Use-cases
+[habits]: https://github.com/CMPUT301F17T30/HabitRabbit/wiki/Habits
