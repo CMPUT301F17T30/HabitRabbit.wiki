@@ -12,9 +12,9 @@
 |   | 5 System brings User to HabitHistory |
 | Exceptions |  1 There is no HabitType to assign HabitEvent to. |
 | Qualities |     |
-| Constraints |    |
+| Constraints | comment no more than 20 characters    |
 | Extends |    |
-| Related Artifacts |    |
+| Related Artifacts | US 2.01 ,2.02, 2.03, 2.07   |
 | Notes |    |
     
    
@@ -29,7 +29,7 @@
 |    | 2 System grabs HabitEvent details and displays it on screen | 
 | Exceptions |      |
 | Qualities |     |
-| Constraints |    |
+| Constraints |US 2.04    |
 | Extends |    |
 | Related Artifacts |    |
 | Notes |    |
@@ -48,7 +48,7 @@
 |    | 4 System displays updated HabitHistory without deleted HabitEvent |
 | Exceptions |      |
 | Qualities |     |
-| Constraints |    |
+| Constraints | At least one habit event exists   |
 | Extends |    |
-| Related Artifacts |    |
+| Related Artifacts | US 2.06   |
 | Notes |    |   
