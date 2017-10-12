@@ -1,0 +1,88 @@
+|01.01 AddHabit|   |
+| --- | --- |
+| Actors | User |
+| Goal | Add a new habit |
+| Trigger | User clicks on add habit button |
+| Precondition | None |
+| Postcondition | new habit is displayed in the list |
+| Basic Flow | 1. user tells system that they wish to add a new habit |
+|            | 2. system prompts user to enter the habit details |
+|            | 3. user enters the habit details |
+|            | 4. systems returns to main screen |
+| Exceptions |      |
+| Qualities |     |
+| Constraints |    |
+| Extends |    |
+| Related Artifacts |    |
+| Notes |    |
+    
+     
+| 01.02 ViewHabitDetail |    |
+| --- | --- |
+| Actors | User |
+| Goal | to view the details of a habit |
+| Trigger | user clicks on the habit |
+| Precondition | there is an existing habit | 
+| Postcondition | habit details are displayed |
+| Basic Flow | 1. user tells system that they wish to view a habit |
+|            | 2. system takes user to the detailed habit screen |
+| Exceptions |      |
+| Qualities |     |
+| Constraints |    |
+| Extends |    |
+| Related Artifacts |    |
+| Notes |    |
+   
+    
+| 01.03 EditHabit |    |
+| --- | --- |
+| Actors | User |
+| Goal | to modify the details of a habit |
+| Trigger | user clicks on edit habit button |
+| Precondition | there is an existing habit |
+| Postcondition | habit displays new details |
+| Basic Flow | 1. user tells system they wish to edit a habit |
+|            |2. system prompts user to edit the details of the habit, with cirrent details prepopulated. |
+|    | 3. user changes the details that they want changed. |
+|    | 4. system returns to main screen |
+| Exceptions |      |
+| Qualities |     |
+| Constraints |    |
+| Extends |    |
+| Related Artifacts |    |
+| Notes |    |
+   
+    
+| 01.04 DeleteHabit |   |
+| --- | --- |
+| Actors | User |
+| Goal | to delete an existing habit |
+| Trigger | user clicks on the delte button |
+| Precondition | there is an existing habit |
+| Postcondition | the habit is no longer displayed |
+| Basic Flow | 1. user tells system they wish to delete a habit |
+|   | 2. system asks user to confirm deletion |
+|   | 3. system returns user to main screen |
+| Exceptions |      |
+| Qualities |     |
+| Constraints |    |
+| Extends |    |
+| Related Artifacts |    |
+| Notes |    |
+  
+    
+| 01.05 ViewHabitList |   |
+| --- | --- |
+| Actors | User |
+| Goal | to view the lis of habits |
+| Trigger |    | 
+| Precondition | there are existing habits |
+| Postcondition | the habits are displayed |
+| Basic Flow | 1. user opens app |
+|    | 2. system shows main screen |
+| Exceptions |      |
+| Qualities |     |
+| Constraints |    |
+| Extends |    |
+| Related Artifacts |    |
+| Notes |    |
