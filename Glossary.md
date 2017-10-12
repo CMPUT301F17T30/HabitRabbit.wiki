@@ -5,8 +5,10 @@ Glossary
 the primary user of HabbitRabbit and person whose habits are tracked  
 **Main: **
 > the main screen of HabbitRabbit, which displays the user's list of habits to be completed  
-**HabitType: **
-A type of activity that is repeated over a time frame, which is stored by HabbitRabbit.  
+
+**HabitType:**
+A type of activity that is repeated over a time frame, which is stored by HabbitRabbit. 
+ 
 HabitEvent:  An habit that was done sometime by the User. HabitEvent is linked to HabitType.  
 HabitHistory:  A list of HabitEvents that was done by the User.  
 HabitStatus:  The status of the HabitType that will need to be completed.  
