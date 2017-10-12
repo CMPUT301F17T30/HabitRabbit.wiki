@@ -14,7 +14,7 @@
 | **Photograph:** | A picture that displays the HabitEvent done by the User | 
 | **Reason:** | A reason for why the User wants to do and complete the specified HabitType | 
 | **Comment:** | Additional information about the HabitEvent | 
-| **Map:** | A Google map displaying the various HabitEvents completed with a location specified| 
+| **Map:** | A Google map displaying the various HabitEvents completed with a location specified | 
 | **Location:** | Where the HabitEvent was completed |  
 | **Highlight:** | A HabitEvent is Highlighted when it is within a range of the User's current Location |
 
