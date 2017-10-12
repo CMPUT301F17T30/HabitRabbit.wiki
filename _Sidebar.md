@@ -1,4 +1,4 @@
-* [Use Cases]
+* Use Cases
     * [Habits][habits]
     * [Habit Events][habit events]
     * [Log in][log in]
