@@ -1,6 +1,15 @@
 ## Login ##
 ![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/login.png)
 
+## HabitMain ##
+![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/habit%20main.png)
+
+## AddHabit ##
+![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/add%20habit.png)
+
+## ViewHabit ##
+![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/view%20habit.png)
+
 ## HabitHistory  ##
 ![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/HabitHistoryComment.png)  
 
@@ -19,4 +28,3 @@
 
 ## FriendView ##
 ![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/FriendViewComment.png)  
-
