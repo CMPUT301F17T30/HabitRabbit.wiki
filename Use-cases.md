@@ -6,9 +6,9 @@ Use Cases
 01.04 DeleteHabit   
 01.05 ViewHabitList  
 
-02.01 AddHabitEvent
-02.02 ViewHabitEventDetail 
-02.03 DeleteHabitEvent 
+02.01 AddHabitEvent  
+02.02 ViewHabitEventDetail   
+02.03 DeleteHabitEvent   
 
 03.01 Login
 
