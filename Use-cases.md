@@ -11,76 +11,105 @@ Use Cases
 |            | 2. system prompts user to enter the habit details |
 |            | 3. user enters the habit details |
 |            | 4. systems returns to main screen |
-
-01.02 ViewHabitDetail
-
-Actors: User
-Goal: to view the details of a habit
-Trigger: user clicks on the habit
-Precondition: there is an existing habit 
-Postcondition: habit details are displayed
-
-Basic Flow:
-1. user tells system that they wish to view a habit
-2. system takes user to the detailed habit screen
-
-01.03 EditHabit
-
-Actors: User
-Goal: to modify the details of a habit
-Trigger: user clicks on edit habit button
-Precondition: there is an existing habit
-Postcondition: habit displays new details
-
-Basic Flow:
-1. user tells system they wish to edit a habit
-2. system prompts user to edit the details of the habit, with cirrent details prepopulated.
-3. user changes the details that they want changed.
-4. system returns to main screen
-
-01.04 DeleteHabit
-
-Actors: User
-Goal: to delete an existing habit
-Trigger: user clicks on the delte button
-Precondition: there is an existing habit
-Postcondition: the habit is no longer displayed
-
-Basic Flow:
-1. user tells system they wish to delete a habit
-2. system asks user to confirm deletion
-3. system returns user to main screen
-
-01.05 ViewHabitList
-
-Actors: User
-Goal: to view the lis of habits
-Trigger: 
-Precondition: there are existing habits
-Postcondition: the habits are displayed
-
-Basic Flow:
-1. user opens app
-2. system shows main screen
-
-
-02.01 AddHabitEvent
-
-Actors: User  
-Goal: User creates HabitEvent  
-Trigger: User selects AddHabbitEvent  
-Precondition: There is an existing Habit.  
-Postcondition: An existing Habit has a new HabitEvent, which has a name, the habit being done and other optional properties.  
-
-Basic Flow:  
-1 User tells System that they want a new HabitEvent  
-Exceptions:  
-1 There is no HabitType to assign HabitEvent to.
-2 System displays AddHabitEvent screen and prompts User for Name, HabitType, Comment(optional), and Photograph(optional).  
-3 User enters Name(required), HabitType(required), Comment(optional), and Photograph(optional).  
-4 System adds HabitEvent to HabitHistory, which the Event is also linked to HabitType.  
-5 System brings User to HabitHistory  
-
+| Exceptions |      |
+| Qualities |     |
+| Constraints |    |
+| Extends |    |
+| Artifacts |    |
+| Notes |    |
+    
+     
+| 01.02 ViewHabitDetail |    |
+| --- | --- |
+| Actors | User |
+| Goal | to view the details of a habit |
+| Trigger | user clicks on the habit |
+| Precondition | there is an existing habit | 
+| Postcondition | habit details are displayed |
+| Basic Flow | 1. user tells system that they wish to view a habit |
+|            | 2. system takes user to the detailed habit screen |
+| Exceptions |      |
+| Qualities |     |
+| Constraints |    |
+| Extends |    |
+| Artifacts |    |
+| Notes |    |
+   
+    
+| 01.03 EditHabit |    |
+| --- | --- |
+| Actors | User |
+| Goal | to modify the details of a habit |
+| Trigger | user clicks on edit habit button |
+| Precondition | there is an existing habit |
+| Postcondition | habit displays new details |
+| Basic Flow | 1. user tells system they wish to edit a habit |
+|            |2. system prompts user to edit the details of the habit, with cirrent details prepopulated. |
+|    | 3. user changes the details that they want changed. |
+|    | 4. system returns to main screen |
+| Exceptions |      |
+| Qualities |     |
+| Constraints |    |
+| Extends |    |
+| Artifacts |    |
+| Notes |    |
+   
+    
+| 01.04 DeleteHabit |   |
+| --- | --- |
+| Actors | User |
+| Goal | to delete an existing habit |
+| Trigger | user clicks on the delte button |
+| Precondition | there is an existing habit |
+| Postcondition | the habit is no longer displayed |
+| Basic Flow | 1. user tells system they wish to delete a habit |
+|   | 2. system asks user to confirm deletion |
+|   | 3. system returns user to main screen |
+| Exceptions |      |
+| Qualities |     |
+| Constraints |    |
+| Extends |    |
+| Artifacts |    |
+| Notes |    |
+  
+    
+| 01.05 ViewHabitList |   |
+| --- | --- |
+| Actors | User |
+| Goal | to view the lis of habits |
+| Trigger |    | 
+| Precondition | there are existing habits |
+| Postcondition | the habits are displayed |
+| Basic Flow | 1. user opens app |
+|    | 2. system shows main screen |
+| Exceptions |      |
+| Qualities |     |
+| Constraints |    |
+| Extends |    |
+| Artifacts |    |
+| Notes |    |
+  
+   
+| 02.01 AddHabitEvent |    |
+| --- | --- |
+| Actors | User |  
+| Goal | User creates HabitEvent |  
+| Trigger | User selects AddHabbitEvent | 
+| Precondition | There is an existing Habit. | 
+| Postcondition | An existing Habit has a new HabitEvent, which has a name, the habit being done and other optional properties. |
+| Basic Flow |  1 User tells System that they want a new HabitEvent |
+|   | 2 System displays AddHabitEvent screen and prompts User for Name, HabitType, Comment(optional), and Photograph(optional). |
+|   | 3 User enters Name(required), HabitType(required), Comment(optional), and Photograph(optional). | 
+|    | 4 System adds HabitEvent to HabitHistory, which the Event is also linked to HabitType. | 
+|   | 5 System brings User to HabitHistory |
+| Exceptions |  1 There is no HabitType to assign HabitEvent to. |
+| Qualities |     |
+| Constraints |    |
+| Extends |    |
+| Artifacts |    |
+| Notes |    |
+    
+   
 02.02 ViewHabitEventDetail
 
 Actors: User  
