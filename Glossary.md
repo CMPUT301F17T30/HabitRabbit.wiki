@@ -1,4 +1,4 @@
-Glossary  
+## Glossary  
 
 
 **User:**
@@ -31,13 +31,13 @@ Only display a list of HabitEvents that are related to the HabitTypes that are s
 **Search:**  
 Look for specific HabitEvents and HabitTypes that contain keywords defined by the User. 
  
-**Photograph: **
+**Photograph:**
  A picture that displays the HabitEvent done by the User. 
  
-**Reason: **
+**Reason:**
  An reason for why the User wants to do and complete the specified HabitType. 
  
-**Comment: **
+**Comment:**
 Additional information about the HabitEvent.  
 
 **Map:**
