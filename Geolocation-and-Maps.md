@@ -1,19 +1,16 @@
-06.01 ViewHabbitMap
-Actors: user
-Goal: View a map of habit events with location by user filter/ select friends/ self habit events or participants habit events with in 5km of current location. 
-Trigger: User click button “map” either in “Friends” page or “Habit History” page
-Precondition: User has friends or habit history. 
-Postcondition: All habit events user wants to show with location will showed on map
-
-Basic Flow:
-1. user clicks the “map” button
-2. system shows a map. 
-3. user can select to show which person’s habit event location by select Friends’ location/ participants closed.
-4. system will show locations of habit events user want to show.
-
-Exceptions:
-3 If user has friends or participants following 
-3.1 system might remind user he/she does not have friends or just show an empty map.
+| 06.01 ViewHabbitMap |   |
+| --- | --- |
+| Actors | user |
+| Goal | View a map of habit events with location by user filter/ select friends/ self habit events or participants habit events with in 5km of current location. | 
+| Trigger | User click button “map” either in “Friends” page or “Habit History” page |
+| Precondition | User has friends or habit history. | 
+| Postcondition | All habit events user wants to show with location will showed on map |
+| Basic Flow | 1. user clicks the “map” button |
+|    | 2. system shows a map. | 
+|     | 3. user can select to show which person’s habit event location by select Friends’ location/ participants closed. |
+|     | 4. system will show locations of habit events user want to show. |
+| Exceptions | 3 If user has friends or participants following |
+|    | 3.1 system might remind user he/she does not have friends or just show an empty map. |
 
 
 06.02 ViewFriendMap
