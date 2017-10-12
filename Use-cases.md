@@ -70,55 +70,55 @@ Basic flow:
 5 User submits a keyword   
 6 System presents list of all habit events with a comment matching the keyword   
 
-05.01 RequestFollow 
-Participating Actors: User
-Goal: User finds another user and sends out a follow request to this user.
-Trigger: User clicks the add button in Friends page.
-Precondition: User knows the user’s id he or she wants to follow.
-Postcondition: None
-Basic Flow:
-	1 User clicks the add button in Friends page
-	2 System prompts the user to input the user id
-	3 User types the user’s id he/she wants to follow
-	4 User clicks the add button in Add Friend’s page
-	5 System sends out a follow request to the user that has the user id
-Exceptions:
-	5 If the user id typed in is not matching to any user.
-Qualities: The user who receives the request should have the exact user id.
-Constraints: None
+05.01 RequestFollow   
+Participating Actors: User  
+Goal: User finds another user and sends out a follow request to this user.  
+Trigger: User clicks the add button in Friends page.  
+Precondition: User knows the user’s id he or she wants to follow.  
+Postcondition: None  
+Basic Flow:  
+	1 User clicks the add button in Friends page  
+	2 System prompts the user to input the user id  
+	3 User types the user’s id he/she wants to follow  
+	4 User clicks the add button in Add Friend’s page  
+	5 System sends out a follow request to the user that has the user id  
+Exceptions:  
+	5 If the user id typed in is not matching to any user.  
+Qualities: The user who receives the request should have the exact user id.  
+Constraints: None  
  
-05.02 PermitFollow  
-Participating Actors: User
-Goal: User gives the permission to another user to follow or declines the follow request
-Trigger: User clicks the request button in Friends page.
-Precondition: None
-Postcondition: System shows a list of requests sent out from different users
-Basic Flow:
-1 User clicks the request button in Friends page
-2 System lists all the requests sent out from different users
-3 User clicks the accept button besides the request from one user
-4 System allows the user(who sent the request) to keep track of user’s habits, habits’ statues and most recent event of each habit
-5 System removes the request from request list
-6 User clicks the decline button besides the request from one user
-7 System removes the request from request list
-Exceptions:
-	2 No one sends a request to user
-Qualities: None
-Constraints: None
+05.02 PermitFollow    
+Participating Actors: User   
+Goal: User gives the permission to another user to follow or declines the follow request   
+Trigger: User clicks the request button in Friends page.   
+Precondition: None   
+Postcondition: System shows a list of requests sent out from different users  
+Basic Flow:   
+1 User clicks the request button in Friends page       
+2 System lists all the requests sent out from different users     
+3 User clicks the accept button besides the request from one user     
+4 System allows the user(who sent the request) to keep track of user’s habits, habits’ statues and most recent event of each habit     
+5 System removes the request from request list      
+6 User clicks the decline button besides the request from one user       
+7 System removes the request from request list      
+Exceptions:        
+	2 No one sends a request to user        
+Qualities: None      
+Constraints: None      
 
-05.03 ViewFriendHabits  
-Participating Actors: User, other following users
-Goal: User can see a list of habits statues of the following users
-Trigger: User clicks the Friend button in Main.
-Precondition: None
-Postcondition: System shows a list
-Basic Flow:
-	1 User clicks the Friend button in Main
-	2 Systems lists the habit statues and most recent event of the following user and they are ordered by users’ id then habit title
-Exceptions:
-	2 User does not follow any user
-Qualities:
-Constraints: None
+05.03 ViewFriendHabits        
+Participating Actors: User, other following users       
+Goal: User can see a list of habits statues of the following users       
+Trigger: User clicks the Friend button in Main.       
+Precondition: None       
+Postcondition: System shows a list      
+Basic Flow:        
+	1 User clicks the Friend button in Main      
+	2 Systems lists the habit statues and most recent event of the following user and they are ordered by users’ id then habit title      
+Exceptions:       
+	2 User does not follow any user       
+Qualities:      
+Constraints: None       
 
 
 06.01 ViewHabbitMap  
