@@ -29,9 +29,9 @@
 |    | 2 System grabs HabitEvent details and displays it on screen | 
 | Exceptions |      |
 | Qualities |     |
-| Constraints |US 2.04    |
+| Constraints |     |
 | Extends |    |
-| Related Artifacts |    |
+| Related Artifacts | US 2.04   |
 | Notes |    |
   
 
@@ -40,7 +40,7 @@
 | Actors | User |  
 | Goal | User deletes a HabitEvent | 
 | Trigger | User selects DeleteHabitEvent | 
-| Precondition | There is an existing Habit and an existing HabitEvent, User knows which HabitEvent to delete, HabitEvent that is going to be deleted exists. |  
+| Precondition | There is an existing Habit and an existing HabitEvent, User knows which HabitEvent to delete |  
 | Postcondition | HabitEvent is removed from HabitHistory. | 
 | Basic Flow | 1 User selects HabitEvent |  
 |    | 2 User selects DeleteHabitEvent |  
