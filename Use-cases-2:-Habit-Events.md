@@ -54,7 +54,7 @@
 | Notes |    |   
 
 
-| 02.03 EditHabitEvent |     | 
+| 02.04 EditHabitEvent |     | 
 | --- | --- |
 | Actors | User |  
 | Goal | to update the details of a habit event | 
