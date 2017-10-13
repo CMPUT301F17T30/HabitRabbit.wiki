@@ -20,5 +20,7 @@
 [story]: https://github.com/CMPUT301F17T30/HabitRabbit/wiki/Storyboard
 
 * [Release Plan][plan]
+* [Glossary][glossary]
 
 [plan]:  https://github.com/CMPUT301F17T30/HabitRabbit/wiki/Release-planning
+[glossary]: https://github.com/CMPUT301F17T30/HabitRabbit/wiki/Glossary
