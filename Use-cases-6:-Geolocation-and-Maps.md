@@ -1,4 +1,4 @@
-| 06.01 ViewHabbitMap |   |
+| 06.01 ViewHabitMap |   |
 | --- | --- |
 | Actors | user |
 | Goal | View a map of habit events with location by user filter/ select friends/ self habit events or participants habit events with in 5km of current location. | 
@@ -36,7 +36,7 @@
 | Notes |    |
 
 
-| 06.03 HighlightCloseHabbits |     |
+| 06.03 HighlightCloseHabits |     |
 | --- | --- |
 | Actor | user |
 | Goal | View map of user self or participants within 5km of user current location. |
