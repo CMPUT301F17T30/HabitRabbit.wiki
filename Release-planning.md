@@ -9,8 +9,8 @@ ViewHabitList: US 01.07.01
 
 * 2.x.x 
 AddHabitEvent: US 02.01.01, US 02.02.01, US 02.03.01, US 02.07.01
-ViewHabitEventDetail:
-DeleteHabitEvent:
+ViewHabitEventDetail: US 02.04.01
+DeleteHabitEvent: US 02.06.01
 EditHabitEvent:   
    
 * 4.x.x 
