@@ -19,3 +19,6 @@
 [mockups]: https://github.com/CMPUT301F17T30/HabitRabbit/wiki/Mockups
 [story]: https://github.com/CMPUT301F17T30/HabitRabbit/wiki/Storyboard
 
+* [Release Plan][plan]
+
+[plan]:  https://github.com/CMPUT301F17T30/HabitRabbit/wiki/Release-planning
