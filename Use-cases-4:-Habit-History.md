@@ -3,7 +3,7 @@
 | Actors | User |  
 | Goal | User views a list of past habit events |  
 | Trigger | User selects History option |  
-| Precondition | None | 
+| Precondition | There is at least one existing habit event. | 
 | Postcondition | Habit history is displayed |  
 | Basic flow | 1 User selects History option | 
 |      | 2 System lists all habit events |
@@ -20,7 +20,8 @@
 | Actors | User |  
 | Goal | System displays all habit events matching a certain habit type |  
 | Trigger | User selects Search option in Habit History |    
-| Precondition | User knows which habit type they are searching for |   
+| Precondition | User knows which habit type they are searching for ||
+||  at least one habit event exists |   
 | Postcondition | Filtered habit history is displayed |  
 | Basic flow | 1 User selects History option | 
 |   | 2 System lists all habit events |  
@@ -42,6 +43,7 @@
 | Goal | System displays all habit events with a certain keyword in their comment |   
 | Trigger | User selects Search option in Habit History |   
 | Precondition | User knows keyword they are looking for |  
+|     |  At least one habit event exists |
 | Postcondition | Habit events with a matching comment are displayed |  
 | Basic flow | 1 User selects History option |  
 |   | 2 System lists all habit events |  
