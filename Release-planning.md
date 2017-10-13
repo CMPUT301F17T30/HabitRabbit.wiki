@@ -13,7 +13,7 @@ ViewHabitList: US 01.07.01
 Scheduled for part 5: 
 * 1.x.x    
 ViewHabitList: US 01.08.01
-* 3.01.01
+* Login US 03.01.01
 * 5.x.x
 * 6.x.x
 * 7.01.01
