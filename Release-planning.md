@@ -39,8 +39,8 @@ PermitFollow: US 05.02.01
 ViewFriendHabits: US 05.03.01   
    
 * 6.x.x     
-ViewHabitMap:     
-ViewFriendMap:   
-HighlightCloseHabits:   
+ViewHabitMap: US 06.02.01    
+ViewFriendMap: US 06.03.01  
+HighlightCloseHabits: US 06.04.01   
   
 * 7.01.01
