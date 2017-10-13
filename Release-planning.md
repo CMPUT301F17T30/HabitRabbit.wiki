@@ -8,7 +8,7 @@ DeleteHabit: US 01.05.01
 ViewHabitList: US 01.07.01   
 
 * 2.x.x    
-AddHabitEvent: US 02.01.01, US 02.02.01, US 02.03.01, US 02.07.01
+AddHabitEvent: US 02.01.01, US 02.02.01, US 02.03.01, US 02.07.01  
 ViewHabitEventDetail: US 02.04.01     
 DeleteHabitEvent: US 02.06.01     
 EditHabitEvent: US 02.05.01, US 02.02.01, US 02.03.01  
