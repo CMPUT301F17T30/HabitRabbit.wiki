@@ -58,7 +58,7 @@
 | --- | --- |
 | Actors | User |
 | Goal | to delete an existing habit |
-| Trigger | user clicks on the delte button |
+| Trigger | user clicks on the delete button |
 | Precondition | there is an existing habit |
 | Postcondition | the habit is no longer displayed |
 | Basic Flow | 1. user tells system they wish to delete a habit |
