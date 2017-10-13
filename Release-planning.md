@@ -26,9 +26,9 @@ ViewHabitList: US 01.08.01
 AddHabit: US 07.01.01 
 
 * 2.x.x   
-AddHabitEvent: US 07.01.01
+AddHabitEvent: US 07.01.01   
 DeleteHabitEvent: US 07.01.01  
-EditHabitEvent: US 07.01.01
+EditHabitEvent: US 07.01.01   
    
 * 3.x.x    
 Login: US 03.01.01    
