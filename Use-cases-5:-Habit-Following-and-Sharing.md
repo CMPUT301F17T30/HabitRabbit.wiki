@@ -10,7 +10,10 @@
 |     | 3 User types the user’s id he/she wants to follow |  
 |     | 4 User clicks the add button in Add Friend’s page |  
 |      | 5 System sends out a follow request to the user that has the user id |  
-| Exceptions | 5 If the user id typed in is not matching to any user. |  
+| Exceptions | 4 User is offline |
+|    | 4.1 System returns an error saying "offline" |
+|        | 5 If the user id typed in is not matching to any user or user |  
+|     | 5.1 System returns an error saying "no such a user |
 | Qualities | The user who receives the request should have the exact user id. |  
 | Constraints | None |  
 | Extends |    |
@@ -32,7 +35,8 @@
 |    | 5 System removes the request from request list |         
 |     | 6 User clicks the decline button besides the request from one user |          
 |    | 7 System removes the request from request list |         
-| Exceptions | 2 No one sends a request to user |          
+| Exceptions | 2 No one sends a request to user or user is offline| 
+|     | 2.1 System shows no users |       
 | Qualities | None |       
 | Constraints | None |   
 | Extends |    |   
@@ -49,7 +53,8 @@
 | Postcondition | System shows a list |         
 | Basic Flow | 1 User clicks the Friend button in Main |        
 |    | 2 Systems lists the habit statues and most recent event of the following user and they are ordered by users’ id then habit title |        
-| Exceptions | 2 User does not follow any user |          
+| Exceptions | 2 User does not follow any user or user is offline |
+|     | 2.1 System lists nothing on the screen |          
 | Qualities |     |         
 | Constraints | None |    
 | Extends |    |    
