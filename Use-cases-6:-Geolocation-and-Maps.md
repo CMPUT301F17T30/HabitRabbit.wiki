@@ -7,7 +7,10 @@
 | Postcondition | All habit events of user will show on map |
 | Basic Flow | 1. user clicks the “map” button |
 |    | 2. system shows a map with location. | 
-| Exceptions | 2 If user does not have habit event with location |
+| Exceptions | 1 If user does not have Internet |
+|    | 1.1 System will not show map |
+|    | 1.2 System will display an error |
+|    | 2 If user does not have habit event with location |
 |    | 2.1 system will only show map with out any location. |
 | Qualities |     |
 | Constraints |    |
@@ -26,8 +29,9 @@
 | Basic Flow | 1. user clicks the button "map" in "Friends" page. |
 |      | 2. system finds all recent habit events from friends with location. | 
 |     | 3. system will show locations on map. |
-| Exceptions | 1 If user is off line |
+| Exceptions | 1 If user does not have Internet |
 |    | 1.1 system will not show map |
+|    | 1.1 system will display an error |
 |    | 2 If user does not have friends |
 |    | 2.1 system will only show map with out any location. |
 | Qualities |     |
@@ -48,7 +52,10 @@
 |     | 2. system gets user’s current locations |
 |     | 3. system gets the habit events of users with location or get friends recent habit events in 5km of current location |
 |     | 4. system will show locations on map |
-| Exception | 2 If system cannot get user’s current locations |
+| Exceptions | 1 If user does not have Internet |
+|    | 1.1 system will not show map |
+|    | 1.1 system will display an error |
+|    | 2 If system cannot get user’s current locations |
 |     | 2.1 System display an error |
 | Qualities |     |
 | Constraints |    |
