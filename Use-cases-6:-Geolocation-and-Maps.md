@@ -12,7 +12,7 @@
 | Qualities |     |
 | Constraints |    |
 | Extends |    |
-| Related Artifacts |    |
+| Related Artifacts |  US06.02   |
 | Notes |    |
 
 
@@ -31,7 +31,7 @@
 | Qualities |     |
 | Constraints |    |
 | Extends |    |
-| Related Artifacts |    |
+| Related Artifacts |  US06.03  |
 | Notes |    |
 
 
@@ -51,5 +51,5 @@
 | Qualities |     |
 | Constraints |    |
 | Extends |    |
-| Related Artifacts |    |
+| Related Artifacts |  US06.04  |
 | Notes |    |  
