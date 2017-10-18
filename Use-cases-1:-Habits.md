@@ -43,10 +43,10 @@
 | Precondition | there is an existing habit |
 | Postcondition | habit displays new details |
 | Basic Flow | 1. user tells system they wish to edit a habit |
-|            |2. system prompts user to edit the details of the habit, with cirrent details prepopulated. |
+|            |2. system prompts user to edit the details of the habit, with current details prepopulated. |
 |    | 3. user changes the details that they want changed. |
 |    | 4. system returns to main screen |
-| Exceptions |      |
+| Exceptions | 3 User tries to enter a title or reason with too many characters |
 | Qualities |     |
 | Constraints |    |
 | Extends |    |
