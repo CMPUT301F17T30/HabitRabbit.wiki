@@ -8,7 +8,7 @@
 | Basic Flow |  1 User tells System that they want a new HabitEvent |
 |   | 2 System displays AddHabitEvent screen and prompts User for Name, HabitType, Comment(optional), and Photograph(optional). |
 |   | 3 User enters Name(required), HabitType(required), Comment(optional), and Photograph(optional). | 
-|    | 4 System adds HabitEvent to HabitHistory, which the Event is also linked to HabitType. | 
+|    | 4 System adds HabitEvent to HabitHistory and saves the habit event into the local file, which the Event is also linked to HabitType. | 
 |   | 5 System brings User to HabitHistory |
 | Exceptions |  1 There is no HabitType to assign HabitEvent to. |
 |   | 3 User tries to enter Name, HabitType or Comment with too many characters |
@@ -46,7 +46,7 @@
 | Postcondition | HabitEvent is removed from HabitHistory. | 
 | Basic Flow | 1 User selects HabitEvent |  
 |    | 2 User selects DeleteHabitEvent |  
-|    | 3 System removes HabitEvent from HabitHistory | 
+|    | 3 System removes HabitEvent from HabitHistory and also from the local file | 
 |    | 4 System displays updated HabitHistory without deleted HabitEvent |
 | Exceptions |      |
 | Qualities |     |
@@ -67,6 +67,7 @@
 |    | 2 System displays edit habit event page and prepopulates with current data|  
 |    | 3 User enters new data | 
 |    | 4 User hits confirm button |
+|    | 5 System updates the habit event in the local file |
 | Exceptions |      |
 | Qualities |     |
 | Constraints | comment no more than 20 characters  |
