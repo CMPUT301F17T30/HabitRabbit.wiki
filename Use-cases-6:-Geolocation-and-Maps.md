@@ -26,7 +26,9 @@
 | Basic Flow | 1. user clicks the button "map" in "Friends" page. |
 |      | 2. system finds all recent habit events from friends with location. | 
 |     | 3. system will show locations on map. |
-| Exceptions | 2 If user does not have friends |
+| Exceptions | 1 If user is off line |
+|    | 1.1 system will not show map |
+|    | 2 If user does not have friends |
 |    | 2.1 system will only show map with out any location. |
 | Qualities |     |
 | Constraints |    |
