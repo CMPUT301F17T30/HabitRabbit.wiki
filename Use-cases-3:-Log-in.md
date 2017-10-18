@@ -15,3 +15,22 @@
 | Extends |    |
 | Related Artifacts |  US 3.01  |
 | Notes |    |
+
+| 03.02 Sign Out|    |
+| --- | --- |
+| Actors | User |
+| Goal | User signs out of HabitRabbit, off of phone. |
+| Trigger | User decides to log off of HabitRabbit. |
+| Precondition | User has to be logged on an account on phone |
+| Postcondition | User is logged off of account on phone, go back to Log In activity |
+| Basic Flow | 1 User opens menu |
+|    | 2 User selects log off |
+|    | 3 System prompts User if they want to log off |
+|    | 4 User selects yes |
+|    | 5 System logs off account on phone and shows Log In activity |
+| Exceptions |    |
+| Qualities |    |
+| Constraints |    |
+| Extends |    |
+| Related Artifacts | US 3.01 |
+| Notes |    |
