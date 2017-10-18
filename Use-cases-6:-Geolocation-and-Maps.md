@@ -31,7 +31,7 @@
 |     | 3. system will show locations on map. |
 | Exceptions | 1 If user does not have Internet |
 |    | 1.1 system will not show map |
-|    | 1.1 system will display an error |
+|    | 1.2 system will display an error |
 |    | 2 If user does not have friends |
 |    | 2.1 system will only show map with out any location. |
 | Qualities |     |
@@ -54,7 +54,7 @@
 |     | 4. system will show locations on map |
 | Exceptions | 1 If user does not have Internet |
 |    | 1.1 system will not show map |
-|    | 1.1 system will display an error |
+|    | 1.2 system will display an error |
 |    | 2 If system cannot get user’s current locations |
 |     | 2.1 System display an error |
 | Qualities |     |
