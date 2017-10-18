@@ -30,11 +30,12 @@
 | Postcondition | System shows a list of requests sent out from different users |   
 | Basic Flow | 1 User clicks the request button in Friends page |       
 |    | 2 System lists all the requests sent out from different users |     
-|    | 3 User clicks the accept button besides the request from one user |      
-|    | 4 System allows the user(who sent the request) to keep track of user’s habits, habits’ statues and most recent event of each habit |        
-|    | 5 System removes the request from request list |         
-|     | 6 User clicks the decline button besides the request from one user |          
-|    | 7 System removes the request from request list |         
+|    | 3 User clicks the accept button besides the request from one user |   
+|    | 4 System saves the user id into the local File "Friends" |  
+|    | 5 System allows the user(who sent the request) to keep track of user’s habits, habits’ statues and most recent event of each habit |        
+|    | 6 System removes the request from request list |         
+|     | 7 User clicks the decline button besides the request from one user |          
+|    | 8 System removes the request from request list |         
 | Exceptions | 2 No one sends a request to user or user is offline| 
 |     | 2.1 System shows no users |       
 | Qualities | None |       
