@@ -41,7 +41,7 @@
 | Qualities | None |       
 | Constraints | None |   
 | Extends |    |   
-| Related Artifacts | US 5.02    |  
+| Related Artifacts | US 5.02, US 7.01   |  
 | Notes |    |  
 
     
