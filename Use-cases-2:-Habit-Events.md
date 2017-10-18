@@ -11,8 +11,10 @@
 |    | 4 System adds HabitEvent to HabitHistory, which the Event is also linked to HabitType. | 
 |   | 5 System brings User to HabitHistory |
 | Exceptions |  1 There is no HabitType to assign HabitEvent to. |
+|   | 3 User tries to enter Name, HabitType or Comment with too many characters |
 | Qualities |     |
 | Constraints | comment no more than 20 characters    |
+|   | photograph no larger than 65536 bytes |
 | Extends |    |
 | Related Artifacts | US 2.01 ,2.02, 2.03, 2.07, 7.01   |
 | Notes |    |
