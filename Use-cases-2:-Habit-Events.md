@@ -7,11 +7,14 @@
 | Postcondition | An existing Habit has a new HabitEvent, which has a name, the habit being done and other optional properties. |
 | Basic Flow |  1 User tells System that they want a new HabitEvent |
 |   | 2 System displays AddHabitEvent screen and prompts User for Name, HabitType, Comment(optional), and Photograph(optional). |
-|   | 3 User enters Name(required), HabitType(required), Comment(optional), and Photograph(optional). | 
-|    | 4 System adds HabitEvent to HabitHistory and saves the habit event into the local file, which the Event is also linked to HabitType. | 
+|   | 3 User enters Name(required), HabitType(required), Comment(optional), location(using GPS and optional) and Photograph(optional). | 
+|    | 4 System adds HabitEvent to HabitHistory, saves the habit event into the local file and pushes to the internet, which the Event is also linked to HabitType. | 
 |   | 5 System brings User to HabitHistory |
 | Exceptions |  1 There is no HabitType to assign HabitEvent to. |
-|   | 3 User tries to enter Name, HabitType or Comment with too many characters |
+|   | 3 User tries to enter Name, HabitType or Comment with too many characters or user is offline |
+|   | 3.1 system denied user to use GPS function and sends token "no GPS signal" |
+|   | 4. user is offline |
+|   | 4.1 system sends an error saying "unable to update online" |
 | Qualities |     |
 | Constraints | comment no more than 20 characters    |
 |   | photograph no larger than 65536 bytes |
@@ -28,12 +31,12 @@
 | Precondition | There is an existing Habit and an existing HabitEvent. | 
 | Precondition | HabitEvent details are displayed | 
 | Basic Flow | 1 User selects HabitEvent | 
-|    | 2 System grabs HabitEvent details and displays it on screen | 
+|    | 2 System grabs HabitEvent details from local file and displays it on screen | 
 | Exceptions |      |
 | Qualities |     |
 | Constraints |     |
 | Extends |    |
-| Related Artifacts | US 2.04   |
+| Related Artifacts | US 2.04, US 7.01   |
 | Notes |    |
   
 
@@ -65,10 +68,10 @@
 | Postcondition | detailed habit event page shows updated info | 
 | Basic Flow | 1 User selects edit button |  
 |    | 2 System displays edit habit event page and prepopulates with current data|  
-|    | 3 User enters new data | 
+|    | 3 User enters new data and can input location | 
 |    | 4 User hits confirm button |
 |    | 5 System updates the habit event in the local file |
-| Exceptions |      |
+| Exceptions |     |
 | Qualities |     |
 | Constraints | comment no more than 20 characters  |
 | Extends |    |
