@@ -53,7 +53,7 @@
 | Exceptions | 3 User tries to enter a title or reason with too many characters |
 |      | 3.1 Systems shows an error saying "too many characters" |
 |      | 4. user is offline or system unable to push the habit details  |
-|      | 4.1 system shows an error saying "unable to update to the internet" |
+|      | 4.1 system saves info for later upload |
 | Qualities |     |
 | Constraints |    |
 | Extends |    |
@@ -74,7 +74,7 @@
 |   | 4. system also delete the habit online |
 |   | 5. system returns user to main screen |
 | Exceptions | 4. user is offline |
-|     | 4.1 system will try to update the habit list while user log in again |
+|     | 4.1 system saves info and will upload later |
 | Qualities |     |
 | Constraints |    |
 | Extends |    |
