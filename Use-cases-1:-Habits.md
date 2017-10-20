@@ -8,13 +8,15 @@
 | Basic Flow | 1. user tells system that they wish to add a new habit |
 |            | 2. system prompts user to enter the habit details |
 |            | 3. user enters the habit details |
-|            | 4. systems returns to main screen |
-| Exceptions |      |
+|            | 4. system saves the habit details into a local file and also push them to the internet |
+|            | 5. systems returns to main screen |
+| Exceptions | 4. user is offline or system unable to push the habit details |
+|      | 4.1 system shows an error saying "unable to update to the internet" |
 | Qualities |     |
 | Constraints |habit title no more than 20 characters|
 |            |habit reason be no more than 30 characters|
 | Extends |    |
-| Related Artifacts | US 1.01, 1.06   |
+| Related Artifacts | US 1.01, 1.06, US 7.01   |
 | Notes |    |
     
      
@@ -26,12 +28,13 @@
 | Precondition | there is an existing habit | 
 | Postcondition | habit details are displayed |
 | Basic Flow | 1. user tells system that they wish to view a habit |
-|            | 2. system takes user to the detailed habit screen |
+|      | 2. system retrieves the detail from local file |
+|            | 3. system takes user to the detailed habit screen |
 | Exceptions |      |
 | Qualities |     |
 | Constraints |    |
 | Extends |    |
-| Related Artifacts | US 1.03   |
+| Related Artifacts | US 1.03, US 7.01  |
 | Notes |    |
    
     
@@ -45,12 +48,16 @@
 | Basic Flow | 1. user tells system they wish to edit a habit |
 |            |2. system prompts user to edit the details of the habit, with current details prepopulated. |
 |    | 3. user changes the details that they want changed. |
-|    | 4. system returns to main screen |
+|    | 4. system modify the details in local file and also push the change to the internet | 
+|    | 5. system returns to main screen |
 | Exceptions | 3 User tries to enter a title or reason with too many characters |
+|      | 3.1 Systems shows an error saying "too many characters" |
+|      | 4. user is offline or system unable to push the habit details  |
+|      | 4.1 system shows an error saying "unable to update to the internet" |
 | Qualities |     |
 | Constraints |    |
 | Extends |    |
-| Related Artifacts |US 1.04    |
+| Related Artifacts |US 1.04, US 7.01 |
 | Notes |    |
    
     
@@ -68,7 +75,7 @@
 | Qualities |     |
 | Constraints |    |
 | Extends |    |
-| Related Artifacts |US 1.05    |
+| Related Artifacts |US 1.05, US 7.01   |
 | Notes |    |
   
     
@@ -85,5 +92,5 @@
 | Qualities |     |
 | Constraints |    |
 | Extends |    |
-| Related Artifacts |US 1.07 and 1.08   |
+| Related Artifacts |US 1.07 and 1.08, US 7.01  |
 | Notes |    |
