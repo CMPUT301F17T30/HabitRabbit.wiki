@@ -11,7 +11,7 @@
 |     | 4 User clicks the add button in Add Friend’s page |  
 |      | 5 System sends out a follow request to the user that has the user id |  
 | Exceptions | 4 User is offline |
-|    | 4.1 System returns an error saying "offline" |
+|    | 4.1 System will send the request when it goes online |
 |        | 5 If the user id typed in is not matching to any user or user |  
 |     | 5.1 System returns an error saying "no such a user |
 | Qualities | The user who receives the request should have the exact user id. |  
