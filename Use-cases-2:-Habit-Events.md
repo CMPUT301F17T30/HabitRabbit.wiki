@@ -14,7 +14,7 @@
 |   | 3 User tries to enter Name, HabitType or Comment with too many characters or user is offline |
 |   | 3.1 system denied user to use GPS function and sends token "no GPS signal" |
 |   | 4. user is offline |
-|   | 4.1 system sends an error saying "unable to update online" |
+|   | 4.1 system saves info and will upload later |
 | Qualities |     |
 | Constraints | comment no more than 20 characters    |
 |   | photograph no larger than 65536 bytes |
@@ -49,9 +49,10 @@
 | Postcondition | HabitEvent is removed from HabitHistory. | 
 | Basic Flow | 1 User selects HabitEvent |  
 |    | 2 User selects DeleteHabitEvent |  
-|    | 3 System removes HabitEvent from HabitHistory and also from the local file | 
+|    | 3 System removes HabitEvent from HabitHistory and also from the local file, and internet | 
 |    | 4 System displays updated HabitHistory without deleted HabitEvent |
-| Exceptions |      |
+| Exceptions |3.1 user not online|
+|      |     3.2 system will upload data later|
 | Qualities |     |
 | Constraints | At least one habit event exists   |
 | Extends |    |
@@ -70,8 +71,9 @@
 |    | 2 System displays edit habit event page and prepopulates with current data|  
 |    | 3 User enters new data and can input location | 
 |    | 4 User hits confirm button |
-|    | 5 System updates the habit event in the local file |
-| Exceptions |     |
+|    | 5 System updates the habit event in the local file and uploads to internet|
+| Exceptions |5.1 user is not online    |
+|            |5.2 system saves data and will upload later|
 | Qualities |     |
 | Constraints | comment no more than 20 characters  |
 | Extends |    |
