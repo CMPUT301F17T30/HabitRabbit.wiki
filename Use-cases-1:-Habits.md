@@ -11,7 +11,7 @@
 |            | 4. system saves the habit details into a local file and also push them to the internet |
 |            | 5. systems returns to main screen |
 | Exceptions | 4. user is offline or system unable to push the habit details |
-|      | 4.1 system shows an error saying "unable to update to the internet" |
+|      | 4.1 system stores information and will push it later |
 | Qualities |     |
 | Constraints |habit title no more than 20 characters|
 |            |habit reason be no more than 30 characters|
