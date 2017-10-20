@@ -16,7 +16,7 @@
 | Constraints |habit title no more than 20 characters|
 |            |habit reason be no more than 30 characters|
 | Extends |    |
-| Related Artifacts | US 1.01, 1.06, US 7.01   |
+| Related Artifacts | US 1.01, US 1.02, US 1.06, US 7.01   |
 | Notes |    |
     
      
@@ -34,7 +34,7 @@
 | Qualities |     |
 | Constraints |    |
 | Extends |    |
-| Related Artifacts | US 1.03, US 7.01  |
+| Related Artifacts | US 1.03, US 1.08, US 7.01  |
 | Notes |    |
    
     
@@ -57,7 +57,7 @@
 | Qualities |     |
 | Constraints |    |
 | Extends |    |
-| Related Artifacts |US 1.04, US 7.01 |
+| Related Artifacts |US 1.04, US 1.06, US 7.01 |
 | Notes |    |
    
     
