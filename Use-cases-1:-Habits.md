@@ -70,8 +70,11 @@
 | Postcondition | the habit is no longer displayed |
 | Basic Flow | 1. user tells system they wish to delete a habit |
 |   | 2. system asks user to confirm deletion |
-|   | 3. system returns user to main screen |
-| Exceptions |      |
+|   | 3. system delete the habit from local file |
+|   | 4. system also delete the habit online |
+|   | 5. system returns user to main screen |
+| Exceptions | 4. user is offline |
+|     | 4.1 system will try to update the habit list while user log in again |
 | Qualities |     |
 | Constraints |    |
 | Extends |    |
@@ -87,7 +90,8 @@
 | Precondition | there are existing habits |
 | Postcondition | the habits are displayed |
 | Basic Flow | 1. user opens app |
-|    | 2. system shows main screen |
+|    | 2. system retrieves habit list from local file |
+|    | 3. and shows them on main screen |
 | Exceptions |      |
 | Qualities |     |
 | Constraints |    |
