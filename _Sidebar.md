@@ -19,6 +19,13 @@
 [mockups]: https://github.com/CMPUT301F17T30/HabitRabbit/wiki/Mockups
 [story]: https://github.com/CMPUT301F17T30/HabitRabbit/wiki/Storyboard
 
+* [UML Diagram][umldiagram]
+    * [UML Classes][umlclasses]
+
+[umlclasses]: https://github.com/CMPUT301F17T30/HabitRabbit/wiki/UML-Classes
+[umldiagram]: https://github.com/CMPUT301F17T30/HabitRabbit/wiki/UML-Diagram
+
+
 * [Release Plan][plan]
 * [Glossary][glossary]
 
