@@ -33,4 +33,5 @@
 [glossary]: https://github.com/CMPUT301F17T30/HabitRabbit/wiki/Glossary
 
 * [Libraries and Dependencies][lib]
+
 [lib]: https://github.com/CMPUT301F17T30/HabitRabbit/wiki/Libraries-and-Dependencies
