@@ -1,2 +1,2 @@
-* [Load and compress image](http://curious-blog.blogspot.ca/2013/06/pick-image-and-upload-to-server-in.html)
-* [Runtime permission](https://developer.android.com/training/permissions/requesting.html)
+* [Load and compress image](http://curious-blog.blogspot.ca/2013/06/pick-image-and-upload-to-server-in.html) - We will use this to get the image from photo gallery and compress the bitmap to desired file size.
+* [Runtime permission](https://developer.android.com/training/permissions/requesting.html) - We will use this to check permission at runtime.
