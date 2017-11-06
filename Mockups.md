@@ -22,7 +22,7 @@
 
 
 ## ViewEventDetail
-![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/ViewEventDetailComment.png)  
+![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/doc/viewEvent.png)
 
 
 ## EditEvent ##
