@@ -18,7 +18,7 @@
 
 
 ## AddEvent ##
-![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/AddEventComment.png)  
+![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/doc/addEvent.png)
 
 
 ## ViewEventDetail
@@ -26,7 +26,7 @@
 
 
 ## EditEvent ##
-![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/EditEventComment.png)  
+![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/doc/editEvent%20.png) 
 
 ## CommentSearch ##
 ![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/search%20in%20comment.png)
