@@ -15,9 +15,7 @@ EditHabitEvent: US 02.05.01, US 02.02.01, US 02.03.01
    
 * 4.x.x   
 ViewHistory: US 04.01.01   
-FilterHistory: US 04.02.01    
-SearchHistory: US 04.03.01    
-   
+
     
 Scheduled for part 5: 
   
@@ -31,7 +29,12 @@ DeleteHabitEvent: US 07.01.01
 EditHabitEvent: US 07.01.01   
    
 * 3.x.x    
-Login: US 03.01.01    
+Login: US 03.01.01  
+
+* 4.x.x 
+FilterHistory: US 04.02.01    
+SearchHistory: US 04.03.01    
+     
 
 * 5.x.x  
 RequestFollow: US 05.01.01   
