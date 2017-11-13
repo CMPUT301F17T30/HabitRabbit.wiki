@@ -31,7 +31,7 @@ EditHabitEvent: US 07.01.01
 * 3.x.x    
 Login: US 03.01.01  
 
-* 4.x.x 
+* 4.x.x   
 FilterHistory: US 04.02.01    
 SearchHistory: US 04.03.01    
      
