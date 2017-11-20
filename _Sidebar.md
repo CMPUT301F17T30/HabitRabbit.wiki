@@ -33,7 +33,7 @@
 [glossary]: https://github.com/CMPUT301F17T30/HabitRabbit/wiki/Glossary
 
 * [Libraries and Dependencies][lib]
-* [Reuse Statement][reuse]
+    * [Reuse Statement][reuse]
 
 [reuse]: https://github.com/CMPUT301F17T30/HabitRabbit/wiki/Reuse-Statement
 [lib]: https://github.com/CMPUT301F17T30/HabitRabbit/wiki/Libraries-and-Dependencies
