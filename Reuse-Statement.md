@@ -12,3 +12,6 @@ https://github.com/searchbox-io/Jest/tree/master/jest-droid
 EPL v2.0   
 https://github.com/junit-team/junit5/   
 http://junit.org/junit5/  
+
+* Calculate distance in map:  
+https://stackoverflow.com/questions/14394366/find-distance-between-two-points-on-map-using-google-map-api-v2
