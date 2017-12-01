@@ -51,7 +51,7 @@
 | Basic Flow | 1. user clicks button “See friend in 5km” or "See habit event in 5km" |
 |     | 2. system gets user’s current locations |
 |     | 3. system gets the habit events of users with location or get friends recent habit events in 5km of current location |
-|     | 4. system will show locations on map |
+|     | 4. system will highlight those locations with stars on map |
 | Exceptions | 1 If user does not have Internet |
 |    | 1.1 system will not show map |
 |    | 1.2 system will display an error |
