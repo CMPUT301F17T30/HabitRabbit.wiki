@@ -7,10 +7,12 @@
 | Postcondition | An existing Habit has a new HabitEvent, which has a name, the habit being done and other optional properties. |
 | Basic Flow |  1 User tells System that they want a new HabitEvent |
 |   | 2 System displays AddHabitEvent screen and prompts User for Name, HabitType, Comment(optional), and Photograph(optional). |
-|   | 3 User enters Name(required), HabitType(required), Comment(optional), location(using GPS and optional) and Photograph(optional). | 
+|   | 3 User enters Name(required), HabitType(required), Comment(optional), location(using GPS and optional) and Photograph(optional), date(required) within one week before today. | 
 |    | 4 System adds HabitEvent to HabitHistory, saves the habit event into the local file and pushes to the internet, which the Event is also linked to HabitType. | 
 |   | 5 System brings User to HabitHistory |
 | Exceptions |  1 There is no HabitType to assign HabitEvent to. |
+|    | 3. User tried to added more than one habit events of one type in same date|
+|    | 3.1 system will set an error "You cannot add more than one habit events in same date" |
 |   | 3 User tries to enter Name, HabitType or Comment with too many characters or user is offline |
 |   | 3.1 system denied user to use GPS function and sends token "no GPS signal" |
 |   | 4. user is offline |
