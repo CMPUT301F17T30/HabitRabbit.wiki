@@ -7,6 +7,7 @@
 
 ## AddHabit ##
 ![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/add%20habit.png)
+![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/doc/screenshot%20for%20mockup/add%20habit.png)
 
 ## ViewHabit ##
 ![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/view%20habit.png)
