@@ -1,5 +1,6 @@
 ## Login ##
 ![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/login.png)
+![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/doc/screenshot%20for%20mockup/login.png)
 
 ## HabitMain ##
 ![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/habit%20main.png)
