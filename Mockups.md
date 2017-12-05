@@ -20,24 +20,27 @@
 
 ## HabitHistory  ##
 ![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/HabitHistoryComment.png)  
+![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/doc/screenshot%20for%20mockup/history%20list.png)
 
 
 ## AddEvent ##
 ![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/doc/addEvent.png)
+![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/doc/screenshot%20for%20mockup/add%20event.png)
 
 
 ## ViewEventDetail
 ![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/doc/viewEvent.png)
+![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/doc/screenshot%20for%20mockup/view%20event.png)
 
 
 ## EditEvent ##
 ![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/doc/editEvent%20.png) 
+![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/doc/screenshot%20for%20mockup/add%20event.png)
 
-## CommentSearch ##
+## CommentSearch and TypeSearch ##
 ![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/search%20in%20comment.png)
-
-## FilterHistory ##
 ![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/Filter%20history.png)
+![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/doc/screenshot%20for%20mockup/search%20event.png)
 
 ## MyLocation ##
 ![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/My%20habit%20event%20location.png)
