@@ -48,9 +48,11 @@
 
 ## FriendView ##
 ![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/FriendViewComment.png) 
+![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/doc/screenshot%20for%20mockup/friend%20list.jpeg)
 
 ## FollowerRequest ##
 ![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/Follower%20request%20list.png)
+![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/doc/screenshot%20for%20mockup/friend%20request.jpeg)
 
 ## SearchFriend ##
 ![](https://github.com/CMPUT301F17T30/HabitRabbit/blob/master/MockupComment/Search%20person%20following.png)
